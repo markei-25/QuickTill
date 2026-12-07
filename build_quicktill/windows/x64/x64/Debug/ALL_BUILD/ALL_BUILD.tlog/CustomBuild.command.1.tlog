@@ -1,0 +1,10 @@
+^C:\USERS\CHARENZ\ONEDRIVE\DOCUMENTS\GITHUB\QUICKTILL\WINDOWS\CMAKELISTS.TXT
+setlocal
+D:\VisualStudio\2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -SC:/Users/Charenz/OneDrive/Documents/GitHub/QuickTill/windows -BC:/Users/Charenz/OneDrive/Documents/GitHub/QuickTill/build_quicktill/windows/x64 --check-stamp-file C:/Users/Charenz/OneDrive/Documents/GitHub/QuickTill/build_quicktill/windows/x64/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

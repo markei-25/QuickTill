@@ -45,6 +45,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen>
           isScrollable: true,
           indicatorColor: Colors.white,
           labelColor: Colors.white,
+          unselectedLabelColor: Colors.grey,
           tabs: const [
             Tab(text: 'Sales'),
             Tab(text: 'History'),

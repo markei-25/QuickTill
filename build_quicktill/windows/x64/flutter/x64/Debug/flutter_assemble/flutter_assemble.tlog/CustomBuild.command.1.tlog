@@ -1,0 +1,28 @@
+^C:\USERS\CHARENZ\ONEDRIVE\DOCUMENTS\GITHUB\QUICKTILL\BUILD_QUICKTILL\WINDOWS\X64\CMAKEFILES\76404F4C1C240D86222CE267352F3FEC\FLUTTER_WINDOWS.DLL.RULE
+setlocal
+D:\VisualStudio\2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -E env FLUTTER_ROOT=D:\flutter PROJECT_DIR=C:\Users\Charenz\OneDrive\Documents\GitHub\QuickTill FLUTTER_ROOT=D:\flutter FLUTTER_EPHEMERAL_DIR=C:\Users\Charenz\OneDrive\Documents\GitHub\QuickTill\windows\flutter\ephemeral PROJECT_DIR=C:\Users\Charenz\OneDrive\Documents\GitHub\QuickTill FLUTTER_TARGET=C:\Users\Charenz\OneDrive\Documents\GitHub\QuickTill\lib\main.dart DART_DEFINES=RkxVVFRFUl9CVUlMRF9OQU1FPTEuMC4w,RkxVVFRFUl9CVUlMRF9OVU1CRVI9MQ==,RkxVVFRFUl9WRVJTSU9OPTMuNTAuMg==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049N2JhMDVkZGY5Yg==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049MjQzZmQ4OTM2Nw==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xNC4y DART_OBFUSCATION=false TRACK_WIDGET_CREATION=true TREE_SHAKE_ICONS=false PACKAGE_CONFIG=C:\Users\Charenz\OneDrive\Documents\GitHub\QuickTill\.dart_tool\package_config.json D:/flutter/packages/flutter_tools/bin/tool_backend.bat windows-x64 Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\CHARENZ\ONEDRIVE\DOCUMENTS\GITHUB\QUICKTILL\BUILD_QUICKTILL\WINDOWS\X64\CMAKEFILES\934A9578A30223CD412D035FE9F1FDF5\FLUTTER_ASSEMBLE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\CHARENZ\ONEDRIVE\DOCUMENTS\GITHUB\QUICKTILL\WINDOWS\FLUTTER\CMAKELISTS.TXT
+setlocal
+D:\VisualStudio\2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -SC:/Users/Charenz/OneDrive/Documents/GitHub/QuickTill/windows -BC:/Users/Charenz/OneDrive/Documents/GitHub/QuickTill/build_quicktill/windows/x64 --check-stamp-file C:/Users/Charenz/OneDrive/Documents/GitHub/QuickTill/build_quicktill/windows/x64/flutter/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
